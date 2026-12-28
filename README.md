@@ -1,6 +1,6 @@
 # Hệ thống quản lý thư quán - Trung tâm Victory
 
-Đề tài: Xây dựng hệ thống quản lý thư quán cho trung tâm Victory (bán sách, quản lý kho, thu chi, báo cáo).
+Đề tài: Xây dựng hệ thống quản lý thư quán cho trung tâm Victory (bán sách, quản lý kho, thu chi, báo cáo). /br
 SVTH: Nguyễn Minh Thuận
 MSSV: 110123241
 Email: nguyenminhthuan12055@gmail.com
