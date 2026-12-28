@@ -2,10 +2,10 @@
 
 Đề tài: Xây dựng hệ thống quản lý thư quán cho trung tâm Victory (bán sách, quản lý kho, thu chi, báo cáo). 
 
-- **SVTH:** Nguyễn Minh Thuận
-- **MSSV:** 110123241
-- **Email:** nguyenminhthuan12055@gmail.com
-- **SĐT:** 0354614962
+**SVTH:** Nguyễn Minh Thuận
+**MSSV:** 110123241
+**Email:** nguyenminhthuan12055@gmail.com
+**SĐT:** 0354614962
 
 ## Cấu trúc đồ án
 
